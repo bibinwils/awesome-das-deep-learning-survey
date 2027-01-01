@@ -1,0 +1,11 @@
+"# Table 9. Efficiency results (as reported, not re-run; hardware differs by row; n/r = not reported)."
+Model,Params / FLOPs,Hardware,Latency or throughput,Accuracy and data,Ref.
+DAS-NanoNet,"1,391 params (BJTU model)","FPGA, 50 MHz, 18-bit (two OmniDAS models)",7.90 to 8.46 µs per 16-point input,99.68% on BJTU; FPGA matches GPU on 98.77% and 100% of two OmniDAS test sets,[17]
+DSCNN-3,"4,141 / 0.60 MFLOPs",High-end and low-cost FPGA,0.019 / 0.031 ms; about 169 / 103 km real time,95.72% on out-of-condition test,[60]
+Distilled CNN-4,30.8K / 2.28 MFLOPs (4.33 in [60]),"FPGA, 303 MHz",0.083 ms; about 38.6 km real time,"95.39% on out-of-condition test, before quantisation",[59]
+STFT-AECNN,0.43M,Desktop GPU,0.35 ms per sample,99.94% peak on BJTU,[27]
+DAS-MAE,28M,Desktop GPU,2 ms,99.68% fine-tuned on BJTU (0.32% error),[35]
+MAEPD + VPT-Deep,About 85.8M (0.32% tuned),GPU,Training 0.79 h vs 1.46 h full fine-tune,96.94% gait,[37]
+Photonic accelerator,n/r,Photonic hardware,1.6 TOPS (computed); 0.87 TOPS/W projected,95% vs 98.3% electronic,[61]
+"CNN, one convolutional layer",n/r,CPU,34 µs per classification,99.91% binary excavator,[20]
+DeepSubDAS,n/r,1 GPU,"Real-time factor 0.75 to 2.0 at 36,718 channels",Phase picking,[18]

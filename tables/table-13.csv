@@ -1,0 +1,7 @@
+# Table 13. SPLICE tiers.
+Tier,Name,Split rule,What it measures
+SPLICE-0,Legacy,Random window split as released,Comparability with prior work only; never the headline result
+SPLICE-1,Event-blocked,All windows from one event (or one recording) go to the same fold; augmentation applied after splitting,Within-site generalisation to new events
+SPLICE-2,Space-time blocked,"Contiguous channel blocks and time blocks per fold, with guard bands of at least the event footprint (channels) and the window length plus overlap (time) discarded between folds; an event that spans two blocks is used in only one of them",Generalisation to new positions and later times on the same fiber
+SPLICE-3,Leave-one-site-out,"Train on k-1 sites, fibers or interrogators, test on the held-out one; no target labels used for model selection",Cross-site and cross-fiber transfer
+SPLICE-OS,Open-set add-on,"Fixed held-out unknown classes (at least two, documented), applicable at any tier",Rejection of unknown events

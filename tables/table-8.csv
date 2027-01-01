@@ -1,0 +1,11 @@
+"# Table 8. Robustness evidence (as reported, not re-run; n/r = not reported)."
+Setting,Model,In-domain,Shifted / unknown,Ref.
+"Traffic, cross-street",SA-bi-TA,88.62% (89.05% with temporal derivatives),Up to 17.72% lower; 69.93% to 79.27% on three channel groups,[31]
+"Machinery, other location and day",CNN-4 vs distilled student,99.69% / 99.61% (val),83.41% / 95.39%,[59]
+"Machinery, unseen conditions",DSCNN-3 with cross-domain distillation,"99.49% (val, distilled; undistilled described only as high)",51.93% without vs 95.72% with distillation,[60]
+"Walking or cycling, other area; other road section",SR-Net trained on one site,Above 90% (no exact value given),36.57%; 76.04% (about 40% and 60% in the text),[165]
+"Microseismic, new geometry",YOLOv3,87% recall (457 of 527),73% (126 of 173) and 54% (13 of 24) recall,[50]
+"Perimeter, leave-one-deployment-out (5-shot)",DUPLE,n/r,63.1% and 77.5%,[55]
+"Brno, train 5 classes, test 9",MS-SNN,n/r,"Binary event detection: 97% accuracy, 98% recall; 9-class balanced accuracy 42.93% (10 support samples)",[54]
+"Water perimeter, next-day test, background as unknown",MAE-initialised transformer + SGER,"99.56% (same day, no rejection)",92.13% without rejection; with it 90.96% open-set accuracy; 92.51% known coverage; all background rejected,[159]
+"Belt conveyor, field site",Physics-generated faults plus normal field records,n/r,91.8% binary fault detection,[158]

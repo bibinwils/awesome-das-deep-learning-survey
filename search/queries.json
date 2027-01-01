@@ -1,0 +1,41 @@
+{
+ "since": "2017-01-01",
+ "until": "2026-12-18",
+ "queries": [
+  {
+   "id": "Q1",
+   "arxiv": "(all:\"distributed acoustic sensing\" OR all:\"phi-OTDR\" OR all:\"phase-sensitive OTDR\" OR all:\"distributed vibration sensing\") AND (all:\"deep learning\" OR all:\"neural network\" OR all:CNN OR all:transformer)",
+   "openalex": "distributed acoustic sensing phi-OTDR deep learning neural network event recognition"
+  },
+  {
+   "id": "Q2",
+   "arxiv": "(all:\"distributed acoustic sensing\" OR all:\"phi-OTDR\" OR all:\"phase-sensitive OTDR\" OR all:\"distributed vibration sensing\") AND (all:\"self-supervised\" OR all:\"masked autoencoder\" OR all:\"foundation model\" OR all:pretraining OR all:\"few-shot\")",
+   "openalex": "distributed acoustic sensing self-supervised masked autoencoder foundation model few-shot"
+  },
+  {
+   "id": "Q3",
+   "arxiv": "(all:\"distributed acoustic sensing\" OR all:\"phi-OTDR\" OR all:\"phase-sensitive OTDR\" OR all:\"distributed vibration sensing\") AND (all:\"open-set\" OR all:\"domain adaptation\" OR all:\"domain generalization\" OR all:\"cross-site\" OR all:\"unknown event\")",
+   "openalex": "distributed acoustic sensing open-set domain adaptation generalization unknown events"
+  },
+  {
+   "id": "Q4",
+   "arxiv": "all:\"distributed acoustic sensing\" AND (all:earthquake OR all:\"phase picking\" OR all:microseismic OR all:seismology) AND (all:\"deep learning\" OR all:\"machine learning\" OR all:\"neural network\")",
+   "openalex": "distributed acoustic sensing earthquake detection phase picking microseismic deep learning"
+  },
+  {
+   "id": "Q5",
+   "arxiv": "all:\"distributed acoustic sensing\" AND (all:denoising OR all:\"noise attenuation\" OR all:\"noise removal\") AND (all:\"deep learning\" OR all:\"self-supervised\" OR all:\"neural network\")",
+   "openalex": "distributed acoustic sensing denoising self-supervised deep learning"
+  },
+  {
+   "id": "Q6",
+   "arxiv": "(all:\"distributed acoustic sensing\" OR all:\"phi-OTDR\" OR all:\"phase-sensitive OTDR\" OR all:\"distributed vibration sensing\") AND (all:FPGA OR all:edge OR all:lightweight OR all:\"real-time\" OR all:distillation OR all:photonic)",
+   "openalex": "distributed acoustic sensing phi-OTDR FPGA edge lightweight real-time distillation"
+  },
+  {
+   "id": "Q7",
+   "arxiv": "(all:\"distributed acoustic sensing\" OR all:\"phi-OTDR\" OR all:\"phase-sensitive OTDR\" OR all:\"distributed vibration sensing\") AND (all:\"vision-language\" OR all:CLIP OR all:CLAP OR all:\"language model\" OR all:agent)",
+   "openalex": "distributed acoustic sensing vision-language CLIP CLAP language model agent"
+  }
+ ]
+}

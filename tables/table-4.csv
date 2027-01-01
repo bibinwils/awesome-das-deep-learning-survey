@@ -1,0 +1,48 @@
+"# Table 4. Representative methods placed in the taxonomy (46 entries). Paradigm codes: S supervised (S episodic: metric or meta-learning, trained or tested on few-shot episodes), SS semi-supervised, SSL self-supervised, FM foundation-model adaptation; + marks a combination. Years are those of the first arXiv posting or, without one, of publication. The last column gives the hardest robustness setting evaluated and the hardware on which the paper runs or times the trained model (n/r = none given, including papers that name hardware only for training or for experiments in general; – = full text not available to us). Numbers are in Sections 6 to 12."
+#,Method (year),Paradigm,Input,Architecture,Task and domain,Ref.,Robustness; deployment
+1,Pruned Inception CNN (2019),S,Waterfall,Inception-v3 pruned to 20 MB,5-class perimeter events,[19],Closed-set; n/r
+2,CNN plus heuristics (2021),S,RMS images,"1-layer CNN, heuristic rules","Excavator detection, 17 km",[20],Field trial (3 months); CPU
+3,Amplitude-phase stacked CNN-BiLSTM (2022),S,Amplitude + phase images,Frozen ImageNet CNNs + BiLSTM,"15 vibration classes, lab",[21],Closed-set; n/r
+4,1DSE-ResNeXt + SVM (2022),S,Raw 1D,"1D ResNeXt with SE, SVM head",Railway fence intrusion,[23],Closed-set; laptop PC
+5,STNet (2024),S,S-transform stack,5-conv CNN + NMS,Railway perimeter detection,[24],Closed-set; n/r
+6,Dual-attention multi-event model (2024),SS,Temporal + spatial,"Bidirectional features, dual attention","BJTU, label-efficient",[25],Label-efficient; –
+7,TransformDAS (2025),S + GAN aug.,Multi-channel time series,GAN + transformer in hyperbolic space,BJTU and a six-class industrial set,[26],Closed-set; n/r
+8,STFT-AECNN (2025),S,12-ch STFT,"CNN + spatial efficient attention, triplet loss","BJTU, edge-oriented",[27],"Closed-set; edge-oriented, GPU timing"
+9,GADF/GASF/RP transfer (2025),S,Encoded RGB images,EfficientNet-B0 and 7 others,BJTU,[22],Closed-set; n/r
+10,DAStatFormer (2026),S,24 statistics per channel,Multibranch transformer,"BJTU, Brno",[28],Closed-set; GPU
+11,FTIformer (2025),S,Frequency + time,Integrated transformer,"Intrusion events, private and public set",[29],Simultaneous events; –
+12,ML benchmark (2025),S,Cross-spectral density phase maps,"LR, SVM, KNN, XGBoost, MLP, ResNet, LSTM, Transformer",Rock-slope failure,[30],Closed-set; n/r
+13,SA-bi-TA (2026),S,324 features/frame from 3 adjacent points,BiLSTM + spatial/temporal attention,Urban traffic,[31],Cross-site; n/r
+14,RNN-DAS (2025),S,144 features/frame,LSTM,Volcano-tectonic events,[32],Held-out split of the same events; further tests on another period and volcano; n/r
+15,Semi-supervised rock-slope monitor (2024),SS,Cross-spectral density matrices,VQ-VAE + XGBoost,Rock-slope failure near railway,[16],Later-period test; n/r
+16,SSLAE (2025),SS,Band-filtered RGB,Joint AE + classifier,"Footstep detection, 7 sites",[33],Label-efficient; GPU
+17,CLWTNet (2025),SSL,STFT,"Wavelet-conv encoder, NT-Xent, kNN",5-class φ-OTDR,[34],"Label-free, label noise; n/r"
+18,DAS-MAE (2025),SSL,Waterfall,"MAE, 28M params","BJTU, field damage prevention",[35],Label-efficient; GPU
+19,DAS-MAEv2 (2025),SSL + video init,STFT tensor,"ViViT MAE, 90% masking","BJTU, field",[36],Label-efficient; GPU
+20,MAEPD + VPT (2025),SSL + FM,Mixed images,"ViT-B MAE on 635,860 images, VPT-Deep","Gait, pipe leakage",[37],Parameter-efficient adaptation; GPU
+21,DASFormer (2025),SSL,Waterfall,Swin U-Net masked prediction + GAN,Earthquake detection and picking,[38],Label-efficient; n/r
+22,CLAP-S (2025),FM,Audio-rate signal,CLAP + support-set cache,"Fiber-acoustic ESC-50, gunshots",[39],Few-shot; GPU
+23,CLIP Tip-Adapter-F (2026),FM,STFT mosaic,Frozen CLIP ViT-L/14 + cache,BJTU few-shot,[40],Few-shot; n/r
+24,jDAS (2021/2023),SSL,Waterfall,"U-Net, channel masking",Blind denoising,[41],Denoising only; –
+25,DAS-N2N (2023),SSL,Waterfall patches,"3-layer U-Net, two-fiber pairs",Denoising icequakes,[42],Transfer to a new site; GPU
+26,MAE denoiser (2025),SSL,Waterfall,Masked autoencoder,Offshore earthquake detection,[43],Denoising only; –
+27,CoherentNoise2Self (2024),SSL,Waterfall,Noise2Self with structured masks,Traffic-noise removal,[44],Denoising only; –
+28,Guided unsupervised enhancer (2024),SSL,Patches + CWT scale,FC + self-attention,"SAFOD, FORGE",[45],Denoising only; GPU
+29,PhaseNet-DAS (2023),SS,Waterfall,"2D U-Net, pseudo-labels",P/S picking,[46],Multi-array; 8 GPUs
+30,CNN earthquake detector (2022),S (transfer),Traces,"CNN, CNN+RNN",Earthquake detection,[47],Cross-sensor transfer; –
+31,DASNet (2026),SS,Waterfall,Mask R-CNN + temporal anchors,"Quakes, whales, vessels",[48],"Single cable, multi-year; cloud GPU"
+32,DeepSubDAS (2025),S,Waterfall,DeepLab v3,Submarine P/S picking,[49],Multi-site; GPU
+33,YOLOv3 microseismic detector (2020),S (synthetic),Waterfall,YOLOv3,Microseismic detection,[50],Unseen geometry; n/r
+34,ResNet-50 inversion (2021),S (synthetic),Waterfall,ResNet-50 regression,"Location + velocity, FORGE",[51],Synthetic to field; CPU
+35,DASEventNet (2024),S,Waterfall,ResNet-50,"Microseismicity, FORGE",[52],Closed-set; CPU cluster
+36,ResNet-50 passive-event locator (2024),S (semi-synthetic),Waterfall,ResNet-50,CO2 storage site,[53],Geometry mismatch; CPU
+37,MS-SNN (2026),S episodic (metric),Spectra (FFT) of windows,"Siamese, 5 similarity metrics","Few-shot, novelty, Brno",[54],"Few-shot, novelty; n/r"
+38,DUPLE (2025),S episodic (meta),1D + STFT,Dual prototypes + statistical guidance,Cross-deployment perimeter,[55],Cross-deployment; GPU
+39,WRN28 meta-learner (2024),S episodic (meta),"PSD, band energy",Wide ResNet + logistic regression,"Urban infrastructure, 1/3-shot",[56],Few-shot; n/r
+40,KD + FPGA classifier (2024),S + distillation,Waterfall patch,"ResNet-34 teacher, 4-layer CNN student","Long-distance vibration sensing, 30 km",[59],Out-of-condition; FPGA
+41,DSCNN-3 cross-domain distillation (2025),S + distillation,Raw,"4,141-param depthwise CNN",Long-distance vibration sensing,[60],Out-of-condition; FPGA
+42,DAS-NanoNet (2026),S + NAS,Raw / STFT,DARTS-searched micro-nets,"OmniDAS, BJTU",[17],Closed-set; FPGA
+43,Photonic NN accelerator (2025),S (optical),Binarised 36 × 36 waterfall image,Time-wavelength multiplexed photonic layers,DAS recognition,[61],Closed-set; photonic hardware
+44,Physics-informed generator and noise removal (2025),S (physics-generated data),"Waterfall (public set), STFT (conveyor)","Event generator, background-removal network, classifier",Public event set; belt-conveyor faults,[158],Generated events to field; GPU
+45,SGER open-set rule (2026),SSL + S,Phase images,MAE-initialised transformer with support-gated rejection,"Water-perimeter events, 4 known classes",[159],"Open-set, next-day test; GPU"
+46,MTIDR (2026),SSL,Waterfall,Mean-teacher iterative data refinement,"Denoising, VSP and FORGE",[161],Denoising only; –

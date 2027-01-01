@@ -1,0 +1,18 @@
+"# Table 11. Reported results on the BJTU φ-OTDR dataset [8] (6 classes). As reported, not re-run; n/r = not reported."
+Method,Paradigm,Samples used,Split / label budget,Metric reported,Value,Ref.
+2-D CNN baseline,S,"15,612",Random 8:2,Accuracy,94.0%,[8]
+Dual-attention semi-supervised,SS,n/r,"1,230 labels",Accuracy,96.9%,[25]
+DAS-MAE,SSL,About 15k,"1,230 labels",Error,1.1% (98.9% acc.),[35]
+DAS-MAE,SSL,About 15k,"Full fine-tune (about 12,000 / 3,000); best ablation setting, scored on the test set",Error,0.32% (99.68% acc.),[35]
+DAS-MAEv2,SSL + video,About 15k,15 labels/class,Error,5.8% (94.2% acc.),[36]
+DAS-MAEv2,SSL + video,About 15k,205 labels/class,Error,0.1% (99.9% acc.),[36]
+GADF/GASF/RP + EfficientNet-B0,"S, transfer","15,612",70/15/15 holdout; 5-fold CV,Accuracy,98.84%; 99.07 ± 0.24%,[22]
+STFT-AECNN,S,"15,419",Random 8:2,Peak accuracy,99.94%,[27]
+ViT-VSEC / ST-T (reimplemented in [27]),S,"15,419",Random 8:2,Accuracy,98.99% / 97.99%,[27]
+DAStatFormer,S,"15,612","About 80/20 (12,553 / 3,059)",Accuracy,99.48%,[28]
+"""DASFormer"" as quoted in [28]",S,n/r,As in source,Accuracy,99.60% (model of [103]),[28]
+DAS-NanoNet,S + NAS,n/r,n/r,Accuracy,"99.68% (1,391 params)",[17]
+XM-ACAB (quoted in [17]),SS,n/r,As in source,Accuracy,"0.22 points above DAS-NanoNet, with about 957 times more parameters",[17]
+SS-BiMamba,SSL,n/r,16 shots/class,Accuracy,99.37%,[93]
+CLIP + Tip-Adapter-F,FM,"3,792-image balanced subset",128 shots/class; 120 test/class,Accuracy,96.81 ± 0.42%,[40]
+CLIP + Tip-Adapter-F,FM,Same,16 shots/class,Accuracy,90.17 ± 0.81%,[40]

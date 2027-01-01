@@ -1,0 +1,10 @@
+"# Table 6. Deep denoisers for DAS (as reported, not re-run; CWT = continuous wavelet transform, VSP = vertical seismic profile)."
+Method,Supervision,Noise assumption,Data,Reported outcome,Ref.
+jDAS,Self-supervised (channel masking),Spatio-temporally incoherent,Synthetic and field,Recovers signals below noise level,[41]
+DAS-N2N,Paired fibers (Noise2Noise),Independent between fibers,Rutford Ice Stream; Oregon transfer,Under 1 s for 30 s × 985 channels; about 10 times faster than jDAS,[42]
+MAE denoiser,Masked reconstruction,Learned,Offshore DAS,S-wave SNR +2.5 dB on average; 2.7 times more S picks,[43]
+CoherentNoise2Self,"Self-supervised, structured masks",Coherent traffic noise,Alpine Fault array,Higher SNR and coherence,[44]
+Guided unsupervised enhancer,Band-pass target + CWT guide,Erratic noise,"SAFOD, FORGE",Better than three benchmark methods (no single number),[45]
+Conditional diffusion,"Self-supervised, CWT-conditioned",Learned,Synthetic and field,Better than benchmark methods (no single number),[160]
+MTIDR,"Self-supervised, mean-teacher refinement",Random and coupling noise,Synthetic; DAS VSP; FORGE,Less signal leakage than hard-copy refinement (qualitative),[161]
+NanoNet denoiser,"Self-supervised, 10,561 params",Learned,Industrial OmniDAS,Median RMS reduction 0.87 to 1.03 dB,[17]

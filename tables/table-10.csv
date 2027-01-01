@@ -1,0 +1,4 @@
+"# Table 10. Language-supervised models applied to fiber sensing (as reported, not re-run)."
+Model,Backbone,Adaptation,Zero-shot,Adapted result,Ref.
+CLIP + Tip-Adapter-F,"CLIP ViT-L/14, frozen","Cache keys, 128 shots/class",16.67% (chance),96.81 ± 0.42% (128 shots); 90.17% (16 shots) on balanced BJTU subset,[40]
+CLAP-S / CLAP-S+,CLAP audio encoder,Support-set cross-attention; adapter; full training set as support,About 36% average (about 25% on the 4 fiber sensors),71.6% / 78.8% average over 5 settings (66.6% / 75.0% on the 4 fiber sensors),[39]

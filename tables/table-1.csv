@@ -1,0 +1,19 @@
+# Table 1. Positioning against existing reviews (scope as stated by each review).
+Review,Year,Scope,Learning methods emphasised
+Tejedor et al. [76],2017,Pipeline surveillance with DAS,Classical machine learning
+Lindsey and Martin [5],2021,Fiber-optic seismology,Geophysical applications
+Kandamali et al. [4],2022,φ-OTDR event identification,Classical ML and supervised deep learning
+Zhu et al. [117],2022,DAS for linear infrastructure,Applications and monitoring practice
+Rahman et al. [116],2024,DAS for railroad condition monitoring,Applications
+Shao et al. [1]; Wu et al. [2],2025,AI-driven DAS; DAS event perception,"Mainly supervised classification; [1] adds unsupervised, semi-supervised, few-shot and transfer learning"
+Rashid et al. [6],2025,DAS for seismology,Geophysical applications
+Shao et al. [157],2025,DAS front end paired with an AI agent,Deep learning for recognition and event prediction
+Deng et al. [148],2025,DAS for road traffic,"Signal processing; CNN, U-Net and YOLO models"
+Saidin and Nawi [3],2026,"ML for infrastructure, 16 primary studies",Systematic mapping
+Xie et al. [147],2026,DAS for industrial infrastructure,Supervised CNN and LSTM; no self-supervised or foundation models
+Iqbal et al. [152],2026,"Earthquake monitoring with seismometer or DAS data, 138 studies (2021 to 2025)","CNN, LSTM, transformer and hybrid models; foundation models only as future work"
+Leal-Junior et al. [153],2026,"DAS principles, configurations and applications",Technology and applications; no learning focus stated in the abstract
+Awwad et al. [155],2026,DAS over deployed telecom fiber networks,"Probe design, coupling, birefringence and phase noise; no learning methods"
+Zain and Qureshi [154],2026,"DAS denoising: hardware, classical and deep methods",Conventional and deep-learning denoising
+Dong et al. [7]; Fuchs et al. [149]; Liu and Ma [150],2024 to 2026,Seismic denoising and processing; geophysical foundation models,"Foundation models for seismic data; DAS only within denoising and related processing [7] or not covered [149, 150]"
+This survey,2026,Deep learning for DAS and φ-OTDR in security and seismology,"Supervised, semi- and self-supervised, foundation-model adaptation, open-set, few-shot and edge; results with split protocols; SPLICE"

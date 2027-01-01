@@ -1,0 +1,13 @@
+Item,Name,What to report,"Done (yes, partly, no)",Value or result,Where in the paper
+S1,Data provenance,"Exact file list or sample IDs, sample count per class, and the channel and time origin of every window when available.",,,
+S2,Split code,Released split indices or seed and script; split performed before augmentation and before any normalisation fitted on data.,,,
+S3,Guard bands,Channel and time guard widths stated and justified by event footprint and window overlap.,,,
+S4,Model selection,"Validation set disjoint from test under the same tier; no test-set selection of backbones, thresholds or epochs.",,,
+S5,Repetition,Mean and standard deviation over at least five seeds or folds; no peak-only numbers.,,,
+S6,Class-balanced metrics,Macro-F1 and balanced accuracy in addition to accuracy; per-class recall and the confusion matrix.,,,
+S7,Operational alarms,"Nuisance alarm rate per km per day (or per hour) and detection delay on continuous data, not only window accuracy.",,,
+S8,Label budget,"Results at fixed labels per class (for example 1, 5, 16, 64 and full) for any pretrained or few-shot method.",,,
+S9,Open-set,AUROC for known versus unknown and open-set classification rate under SPLICE-OS.,,,
+S10,Calibration,Expected calibration error or reliability curves for the alarm threshold used.,,,
+S11,Localisation and seismology metrics,Position error in metres and time error in seconds for detection; pick residuals against manual picks (not only against model-derived picks) and catalogue recall at fixed magnitude for seismology.,,,
+S12,Cost,"Parameters, FLOPs, latency with batch size and hardware, and the headline number: kilometres of fiber (or channels) processed in real time.",,,

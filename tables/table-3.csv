@@ -1,0 +1,7 @@
+# Table 3. Representation families and their trade-offs.
+Family,Spatial context,Reusable pretrained models,Edge cost,Typical use
+Raw 1D trace,None or few channels,Audio SSL encoders (limited),Lowest,"FPGA classifiers [17, 60]"
+Per-channel time-frequency stack,Channel block,"CNNs, video transformers",Medium (transform cost),"Security classification [24, 27, 36]"
+Waterfall image,Full window,"CNN, ViT, U-Net, detectors",Medium to high,"Seismology, SSL pretraining [35, 46, 48]"
+GASF/GADF/recurrence images,"Per channel, tiled",ImageNet CNNs,High (quadratic),Small-data transfer learning [22]
+Statistics and band energies,Aggregated,"Tabular models, transformers",Low,"Long arrays, vessels [12, 28]"

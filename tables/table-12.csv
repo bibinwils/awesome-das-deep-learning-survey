@@ -1,0 +1,6 @@
+"# Table 12. Reported results on the Brno DAS dataset [9] (9 classes). As reported, not re-run."
+Method,Task,Split,Metric,Value,Ref.
+DAStatFormer,"9-class classification, 6,691 windows","About 80/20 (5,352 / 1,339), stratified random according to [164]",Accuracy; macro-F1,99.93%; 99.96%,[28]
+CNN baseline,Window classification,80:10:10,Accuracy; macro-F1,91.4%; 86.8%,[9]
+DASViT1D (quoted in [28]),9-class classification,As in source,Accuracy,93.5%,[28]
+MS-SNN,"Train 5 classes, test 9; detection","Episodic, 5 to 10 shots",Accuracy; recall,97%; 98% (binary detection); nine-way accuracy only 74.4% and 75.0% at 5 and 10 shots (macro-F1 38.3% and 39.8%),[54]

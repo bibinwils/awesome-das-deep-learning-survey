@@ -1,0 +1,10 @@
+"# Table 5. Self-supervised and foundation-model works for DAS (as reported, not re-run)."
+Model,Pretraining data,Objective,Adaptation,Key downstream result,Ref.
+DAS-MAE,"BJTU, about 15k samples, no labels","MAE, 50% random masking","Fine-tune, linear probe","1.1% error with 1,230 labels (BJTU); field error 20.6% to 5.0%",[35]
+DAS-MAEv2,Video (VideoMAE) then BJTU,"Tube MAE, 90% masking","Fine-tune, linear probe",5.8% error at 15 labels/class; field 19.1% to 4.7%,[36]
+MAEPD,"635,860 images from five sources (BJTU counted separately)","MAE, 75% masking",VPT-Deep (0.322% params),Gait 96.94%; pipe leakage 98.83%,[37]
+DASFormer,"31,464 Ridgecrest segments (21,672 training)",Masked prediction + adversarial,Forecasting anomaly score; fine-tune,Detection AUC 0.906 (0.88 with 20 events); picking example with 20 labelled samples,[38]
+MAE denoiser,Offshore DAS,Masked reconstruction,Denoise then pick,S-wave SNR +2.5 dB on average; 2.7 times more S picks,[43]
+CLWTNet,"5-class φ-OTDR, unlabelled",Contrastive NT-Xent,kNN,"0.922 accuracy (label-free encoder, kNN read-out)",[34]
+CLAP-S / CLAP-S+,Audio-text (CLAP),Language-audio contrastive,"Support-set cache, adapter","71.6% / 78.8% average over 5 settings (4 fiber, 1 microphone)",[39]
+CLIP + Tip-Adapter-F,Image-text (CLIP),Language-image contrastive,"Cache tuning, 128 shots/class",96.81% on balanced BJTU subset,[40]

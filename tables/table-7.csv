@@ -1,0 +1,11 @@
+"# Table 7. Seismology results (as reported, not re-run; metrics differ by row)."
+Model,Data,Task,Reported result,Protocol note,Ref.
+CNN / CNN+RNN,"Seismometer train, DAS test",Detection,96.94% / 93.86% accuracy,Cross-sensor transfer,[47]
+PhaseNet-DAS,4 California arrays,P/S picking,"Residual SD 0.06 s (P), 0.25 s (S); associated picks 89 to 92%",No manual labels; vs cross-correlation,[46]
+DASFormer,"Ridgecrest, 90 events",Unsupervised detection,"AUC 0.906, F1 0.565",Time split 45/20/25 events,[38]
+DASNet,"SeaFOAM, 4 years",Multi-class detection and picking,"Best F1 0.89 to 0.98 for most classes; mean P/S arrival-time error about 0.08 s; 7,549 vs 4,971 of 11,285 catalogue quakes",Held-out 20% from the same cable; comparison picker not adapted to it,[48]
+RNN-DAS,La Palma submarine,Volcano-tectonic event detection,"97.46% frame accuracy, F1 93.98% after fine-tuning (95.94%, 92.23% before)",20% held-out split of the same event set; tests on another period without tabulated scores,[32]
+YOLOv3,Synthetic events in real noise; borehole field data,Microseismic detection,">80% of manual events, 2% false",>50% on unseen geometry,[50]
+DASEventNet,FORGE 2022,Microseismic detection,"100% on 260 test examples; >5,700 events not in the Silixa DAS catalogue","Small test set (130 events, 130 noise)",[52]
+ResNet-50 regression,Synthetic + FORGE,"Location, velocity, density","MAE 0.72% (depth), 2.04% (distance), 2.76 and 4.19% (P and S velocity) on synthetics; 30/30 events re-detected",Synthetic test,[51]
+DeepSubDAS,Multi-site submarine,P/S picking,Not tabulated here,Nearly 57M labelled records for training and validation,[49]
